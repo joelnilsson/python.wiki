@@ -1,5 +1,5 @@
 Använd följande kommandon
-* init
+* Init
 * Add *
 * Status
 * Commit -m "Första lektion"
