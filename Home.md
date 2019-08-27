@@ -1,1 +1,1 @@
-Welcome to the python wiki!
+Min Python Wiki, välkommen B-)
