@@ -1,5 +1,6 @@
 Installation av Git
 * Ladda ner Portable Git
+* https://github.com/git-for-windows/git/releases/download/v2.23.0.windows.1/PortableGit-2.23.0-64-bit.7z.exe
 * Skapa en mapp i C: med namnet "Tools"
 * Lägg in PortableGit mappen i Tools
 * Skapa en path till C:/tools/Portablegit/bin
