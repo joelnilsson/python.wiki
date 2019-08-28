@@ -4,4 +4,5 @@ Använd följande kommandon
 * Status
 * Commit -m "Första lektion"
 * Push
+* Pull (Synkronisera filerna)
 * _Git skrivs innan varje kommando ovan_
